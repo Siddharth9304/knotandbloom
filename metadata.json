@@ -1,0 +1,7 @@
+{
+  "name": "Knot & Bloom Crochet",
+  "description": "A boutique e-commerce store for handcrafted crochet items featuring a minimalist design and an AI-powered styling assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
