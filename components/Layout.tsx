@@ -11,7 +11,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       <header className="sticky top-0 z-40 bg-white/70 backdrop-blur-md border-b border-stone-100">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <Link to="/" className="text-2xl font-bold serif text-[#2D2424] tracking-tight">
-            Knot <span className="text-[#C08261]">&</span> Bloom
+            Hooked <span className="text-[#94A684]">Bloom</span> 
           </Link>
           
           <nav className="hidden md:flex items-center gap-10 text-[10px] font-bold uppercase tracking-[0.2em] text-stone-400">
