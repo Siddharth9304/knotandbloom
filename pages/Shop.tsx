@@ -14,9 +14,9 @@ const Shop: React.FC = () => {
     : PRODUCTS.filter(p => p.category === activeCategory);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 md:px-6 py-12">
+    <div className="max-w-7xl mx-auto px-4 md:px-6 py-10">
       {/* Filter Tabs - Horizontally scrollable on mobile */}
-      <div className="mb-16 -mx-4 px-4 md:mx-0 md:px-0">
+      <div className="mb-10 -mx-4 px-4 md:mx-0 md:px-0">
         <div className="flex flex-nowrap md:flex-wrap md:justify-center gap-2 overflow-x-auto md:overflow-x-visible no-scrollbar pb-4 md:pb-0">
           {categories.map(cat => (
             <button
@@ -54,14 +54,14 @@ const Shop: React.FC = () => {
                 </Link>
                 <p className="text-xs font-light text-stone-500">${product.price.toFixed(2)}</p>
               </div>
-              <button 
+              {/* <button 
                 onClick={() => addToCart(product)}
                 className="bg-white text-stone-800 border border-stone-100 p-2 md:p-3 rounded-full hover:bg-stone-900 hover:text-white transition-all shrink-0"
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16m8-8H4" />
                 </svg>
-              </button>
+              </button> */}
             </div>
           </div>
         ))}
