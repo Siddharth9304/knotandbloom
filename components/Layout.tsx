@@ -41,7 +41,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       <footer className="py-12 border-t border-stone-100">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <Link to="/" className="text-xl font-bold serif text-[#2D2424] mb-4 block">
-            Knot & Bloom
+            Hooked <span className="text-[#94A684]">Bloom</span> 
           </Link>
           <div className="flex justify-center gap-8 text-[9px] font-bold text-stone-400 uppercase tracking-widest mb-6">
             <Link to="/shop">Shop</Link>
